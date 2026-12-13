@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-scenestream"
+version = "0.3.0"
+description = "Frame streams in and out of ComfyUI (ACEScct or sRGB codes, HTJ2K): no file paths in the graph, nothing left on the server"
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["imagecodecs>=2026.10.10", "numpy"]
+
+[project.urls]
+Repository = "https://github.com/GearProductions/comfyui-scenestream"
+
+[tool.comfy]
+PublisherId = "gearproductions"
+DisplayName = "SceneStream"

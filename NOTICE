@@ -1,0 +1,10 @@
+comfyui-scenestream
+Copyright 2026 Gear Productions
+
+This product includes software developed by Gear Productions.
+
+"Gear Comp", "Gear" and the Gear logos are names and marks of Gear Productions. The licence
+does not grant the right to use them, except to say where the software comes from.
+
+It uses, without including them: imagecodecs (BSD-3-Clause) and through it OpenJPH (BSD-2-Clause),
+NumPy (BSD-3-Clause), and ComfyUI's own aiohttp and PyTorch.

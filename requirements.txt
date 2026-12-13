@@ -1,0 +1,2 @@
+imagecodecs>=2026.10.10
+numpy
